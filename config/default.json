@@ -1,0 +1,14 @@
+{
+  "ami": {
+    "host": "127.0.0.1",
+    "port": 5038,
+    "username": "bulkuser",
+    "password": "your_ami_password_here"
+  },
+  "sipPeerPrefix": "SIP/goip4/",
+  "playbackFile": "campaign_message",
+  "parallel": 4,
+  "gapBetweenCallsMs": 2500,
+  "logFile": "./logs/app.log",
+  "leadsCsv": "./data/leads.csv"
+}
