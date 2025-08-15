@@ -18,7 +18,6 @@ async function runCampaign() {
   }
 
   const queue = new PQueue({ concurrency: PARALLEL });
-
   await amiService.connect();
 
   let idx = 0;
